@@ -165,6 +165,26 @@
         }
     },
     {
+        "repoURL": "https://github.com/LaurentRDC/distributed-consensus",
+        "name": "raft-consensus",
+        "directory": "raft-consensus",
+        "authors": [
+            {
+                "name": "Laurent P. Rene de Cotret",
+                "github": "LaurentRDC",
+                "homepage": "https://laurentrdc.xyz"
+            }
+        ],
+        "language": "Haskell",
+        "license": "BSD-3-Clause",
+        "features": {
+            "basic": true,
+            "membershipChanges": true,
+            "logCompaction": true,
+            "persistence": true
+        }
+    },
+    {
         "repoURL": "https://github.com/LiangrunDa/raft-lite",
         "name": "Raft Lite",
         "authors": [
