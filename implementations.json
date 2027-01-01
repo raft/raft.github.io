@@ -2095,6 +2095,24 @@
         }
     },
     {
+        "repoURL": "https://github.com/osmantugraseker35-lab/raft-playground",
+        "name": "Raft Playground",
+        "authors": [
+            {
+                "name": "Osman Tu\u011fra \u015eeker",
+                "github": "osmantugraseker35-lab"
+            }
+        ],
+        "language": "TypeScript",
+        "license": "MIT",
+        "features": {
+            "basic": true,
+            "membershipChanges": true,
+            "logCompaction": true,
+            "persistence": true
+        }
+    },
+    {
         "repoURL": "https://github.com/pablosmedina/ckite",
         "name": "ckite",
         "authors": [
